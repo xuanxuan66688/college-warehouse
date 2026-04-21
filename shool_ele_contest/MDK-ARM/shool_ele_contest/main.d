@@ -35,6 +35,7 @@ shool_ele_contest\main.o: ../Core/Inc/usart.h
 shool_ele_contest\main.o: ../Core/Inc/gpio.h
 shool_ele_contest\main.o: D:\keil5\C51\ARM\ARMCC\Bin\..\include\stdio.h
 shool_ele_contest\main.o: D:\keil5\C51\ARM\ARMCC\Bin\..\include\string.h
+shool_ele_contest\main.o: D:\keil5\C51\ARM\ARMCC\Bin\..\include\stdlib.h
 shool_ele_contest\main.o: ./user/motor.h
 shool_ele_contest\main.o: D:\keil5\C51\ARM\ARMCC\Bin\..\include\stdbool.h
 shool_ele_contest\main.o: ./user/encoder.h

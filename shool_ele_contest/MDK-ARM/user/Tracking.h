@@ -13,4 +13,9 @@ void Stop(void);
 void Turn_Left(void);
 void Turn_Right(void);
 void Turn_Back(void);
+void Turn_Back_2(void);
+void K230Tracking(int16_t K230);
+void K230_Left(void);
+void K230_Back(void);
+void K230_Right(void);
 #endif

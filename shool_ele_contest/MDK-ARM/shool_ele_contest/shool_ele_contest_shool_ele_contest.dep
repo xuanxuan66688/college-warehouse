@@ -1,7 +1,7 @@
 Dependencies for Project 'shool_ele_contest', Target 'shool_ele_contest': (DO NOT MODIFY !)
-F (startup_stm32f103xe.s)(0x69DCC951)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include--pd "__UVISION_VERSION SETA 524" --pd "_RTE_ SETA 1" --pd "STM32F10X_HD SETA 1"--list startup_stm32f103xe.lst --xref -o shool_ele_contest\startup_stm32f103xe.o --depend shool_ele_contest\startup_stm32f103xe.d)
-F (../Core/Src/main.c)(0x69E09215)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\main.o --omf_browse shool_ele_contest\main.crf --depend shool_ele_contest\main.d)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (startup_stm32f103xe.s)(0x69E27DB4)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include--pd "__UVISION_VERSION SETA 524" --pd "_RTE_ SETA 1" --pd "STM32F10X_HD SETA 1"--list startup_stm32f103xe.lst --xref -o shool_ele_contest\startup_stm32f103xe.o --depend shool_ele_contest\startup_stm32f103xe.d)
+F (../Core/Src/main.c)(0x69E3EF3B)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\main.o --omf_browse shool_ele_contest\main.crf --depend shool_ele_contest\main.d)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -30,24 +30,25 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-I (../Core/Inc/i2c.h)(0x69DF6C05)
+I (../Core/Inc/i2c.h)(0x69DCC94C)
 I (../Core/Inc/tim.h)(0x69D0CBC7)
-I (../Core/Inc/usart.h)(0x69D37BC0)
+I (../Core/Inc/usart.h)(0x69E27D85)
 I (../Core/Inc/gpio.h)(0x69CFA2ED)
 I (D:\keil5\C51\ARM\ARMCC\include\stdio.h)(0x588B8344)
 I (D:\keil5\C51\ARM\ARMCC\include\string.h)(0x588B8344)
+I (D:\keil5\C51\ARM\ARMCC\include\stdlib.h)(0x588B8344)
 I (./user/motor.h)(0x69D39EA9)
 I (D:\keil5\C51\ARM\ARMCC\include\stdbool.h)(0x588B8344)
 I (./user/encoder.h)(0x69D0DE21)
 I (./user/pid.h)(0x69CE510F)
 I (./user/struct_typedef.h)(0x69CE50D2)
-I (./user/Tracking.h)(0x69D63F39)
-I (./user/tapkey.h)(0x69E08F37)
+I (./user/Tracking.h)(0x69E29F43)
+I (./user/tapkey.h)(0x69DF784B)
 I (./user/OLED.h)(0x69DF726C)
 I (./user/Buzzer.h)(0x69DF7825)
-F (../Core/Src/gpio.c)(0x69E08D46)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\gpio.o --omf_browse shool_ele_contest\gpio.crf --depend shool_ele_contest\gpio.d)
+F (../Core/Src/gpio.c)(0x69E27DB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\gpio.o --omf_browse shool_ele_contest\gpio.crf --depend shool_ele_contest\gpio.d)
 I (../Core/Inc/gpio.h)(0x69CFA2ED)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -76,9 +77,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-F (../Core/Src/i2c.c)(0x69DF6E3A)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\i2c.o --omf_browse shool_ele_contest\i2c.crf --depend shool_ele_contest\i2c.d)
-I (../Core/Inc/i2c.h)(0x69DF6C05)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (../Core/Src/i2c.c)(0x69DF56C4)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\i2c.o --omf_browse shool_ele_contest\i2c.crf --depend shool_ele_contest\i2c.d)
+I (../Core/Inc/i2c.h)(0x69DCC94C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -109,7 +110,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
 F (../Core/Src/tim.c)(0x69D0FD94)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\tim.o --omf_browse shool_ele_contest\tim.crf --depend shool_ele_contest\tim.d)
 I (../Core/Inc/tim.h)(0x69D0CBC7)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -138,9 +139,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-F (../Core/Src/usart.c)(0x69D37BC0)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\usart.o --omf_browse shool_ele_contest\usart.crf --depend shool_ele_contest\usart.d)
-I (../Core/Inc/usart.h)(0x69D37BC0)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (../Core/Src/usart.c)(0x69E27D85)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\usart.o --omf_browse shool_ele_contest\usart.crf --depend shool_ele_contest\usart.d)
+I (../Core/Inc/usart.h)(0x69E27D85)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -169,8 +170,8 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-F (../Core/Src/stm32f1xx_it.c)(0x69D37BC0)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\stm32f1xx_it.o --omf_browse shool_ele_contest\stm32f1xx_it.crf --depend shool_ele_contest\stm32f1xx_it.d)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (../Core/Src/stm32f1xx_it.c)(0x69E27D85)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\stm32f1xx_it.o --omf_browse shool_ele_contest\stm32f1xx_it.crf --depend shool_ele_contest\stm32f1xx_it.d)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -199,9 +200,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-I (../Core/Inc/stm32f1xx_it.h)(0x69D37BC1)
+I (../Core/Inc/stm32f1xx_it.h)(0x69E27D85)
 F (../Core/Src/stm32f1xx_hal_msp.c)(0x69CFA2EF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\stm32f1xx_hal_msp.o --omf_browse shool_ele_contest\stm32f1xx_hal_msp.crf --depend shool_ele_contest\stm32f1xx_hal_msp.d)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -230,71 +231,6 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-F (.\user\OLED.c)(0x69DF726C)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\oled.o --omf_browse shool_ele_contest\oled.crf --depend shool_ele_contest\oled.d)
-I (user\OLED.h)(0x69DF726C)
-I (../Core/Inc/main.h)(0x69E08F1C)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
-I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Include/core_cm3.h)(0x69C7D1C8)
-I (D:\keil5\C51\ARM\ARMCC\include\stdint.h)(0x588B8344)
-I (../Drivers/CMSIS/Include/cmsis_version.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x69C7D1FC)
-I (D:\keil5\C51\ARM\ARMCC\include\stddef.h)(0x588B8344)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-I (../Core/Inc/i2c.h)(0x69DF6C05)
-F (.\user\OLED.h)(0x69DF726C)()
-F (.\user\fonts.c)(0x69DF6D31)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\fonts.o --omf_browse shool_ele_contest\fonts.crf --depend shool_ele_contest\fonts.d)
-I (user\fonts.h)(0x69DF6D2F)
-I (../Core/Inc/main.h)(0x69E08F1C)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
-I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x69C7D1FC)
-I (../Drivers/CMSIS/Include/core_cm3.h)(0x69C7D1C8)
-I (D:\keil5\C51\ARM\ARMCC\include\stdint.h)(0x588B8344)
-I (../Drivers/CMSIS/Include/cmsis_version.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x69C7D1C8)
-I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x69C7D1FC)
-I (D:\keil5\C51\ARM\ARMCC\include\stddef.h)(0x588B8344)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
-I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-F (.\user\fonts.h)(0x69DF6D2F)()
 F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x69C7D1FC)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\stm32f1xx_hal_gpio_ex.o --omf_browse shool_ele_contest\stm32f1xx_hal_gpio_ex.crf --depend shool_ele_contest\stm32f1xx_hal_gpio_ex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
@@ -761,7 +697,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
 F (.\user\motor.c)(0x69DCC6AC)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\motor.o --omf_browse shool_ele_contest\motor.crf --depend shool_ele_contest\motor.d)
 I (user\motor.h)(0x69D39EA9)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -796,7 +732,7 @@ F (.\user\motor.h)(0x69D39EA9)()
 F (.\user\pid.c)(0x69C27CC6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\pid.o --omf_browse shool_ele_contest\pid.crf --depend shool_ele_contest\pid.d)
 I (user\pid.h)(0x69CE510F)
 I (user\struct_typedef.h)(0x69CE50D2)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -829,7 +765,7 @@ F (.\user\pid.h)(0x69CE510F)()
 F (.\user\struct_typedef.h)(0x69CE50D2)()
 F (.\user\encoder.c)(0x69D0DE21)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\encoder.o --omf_browse shool_ele_contest\encoder.crf --depend shool_ele_contest\encoder.d)
 I (user\encoder.h)(0x69D0DE21)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -861,9 +797,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
 I (D:\keil5\C51\ARM\ARMCC\include\stdbool.h)(0x588B8344)
 I (../Core/Inc/tim.h)(0x69D0CBC7)
 F (.\user\encoder.h)(0x69D0DE21)()
-F (.\user\Tracking.c)(0x69DF8943)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\tracking.o --omf_browse shool_ele_contest\tracking.crf --depend shool_ele_contest\tracking.d)
-I (user\Tracking.h)(0x69D63F39)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (.\user\Tracking.c)(0x69E3F029)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\tracking.o --omf_browse shool_ele_contest\tracking.crf --depend shool_ele_contest\tracking.d)
+I (user\Tracking.h)(0x69E29F43)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -897,10 +833,10 @@ I (user\motor.h)(0x69D39EA9)
 I (D:\keil5\C51\ARM\ARMCC\include\stdbool.h)(0x588B8344)
 I (../Core/Inc/tim.h)(0x69D0CBC7)
 I (D:\keil5\C51\ARM\ARMCC\include\stdio.h)(0x588B8344)
-F (.\user\Tracking.h)(0x69D63F39)()
+F (.\user\Tracking.h)(0x69E29F43)()
 F (.\user\Buzzer.c)(0x69DF7824)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\buzzer.o --omf_browse shool_ele_contest\buzzer.crf --depend shool_ele_contest\buzzer.d)
 I (user\Buzzer.h)(0x69DF7825)
-I (../Core/Inc/main.h)(0x69E08F1C)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -931,9 +867,11 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
 I (../Core/Inc/gpio.h)(0x69CFA2ED)
 F (.\user\Buzzer.h)(0x69DF7825)()
-F (.\user\tapkey.c)(0x69E08F1C)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\tapkey.o --omf_browse shool_ele_contest\tapkey.crf --depend shool_ele_contest\tapkey.d)
-I (user\tapkey.h)(0x69E08F37)
-I (../Core/Inc/main.h)(0x69E08F1C)
+F (.\user\tapkey.c)(0x69DF783F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\tapkey.o --omf_browse shool_ele_contest\tapkey.crf --depend shool_ele_contest\tapkey.d)
+F (.\user\tapkey.h)(0x69DF784B)()
+F (.\user\fonts.c)(0x69DF6D31)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\fonts.o --omf_browse shool_ele_contest\fonts.crf --depend shool_ele_contest\fonts.d)
+I (user\fonts.h)(0x69DF6D2F)
+I (../Core/Inc/main.h)(0x69E27DB2)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
@@ -962,5 +900,37 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
-I (../Core/Inc/gpio.h)(0x69CFA2ED)
-F (.\user\tapkey.h)(0x69E08F37)()
+F (.\user\fonts.h)(0x69DF6D2F)()
+F (.\user\OLED.c)(0x69DF726C)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./user-I.\RTE\_shool_ele_contest-ID:\keil5\C51\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-ID:\keil5\C51\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-D__UVISION_VERSION="524" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE-o shool_ele_contest\oled.o --omf_browse shool_ele_contest\oled.crf --depend shool_ele_contest\oled.d)
+I (user\OLED.h)(0x69DF726C)
+I (../Core/Inc/main.h)(0x69E27DB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69C7D1FC)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x69DCC94E)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x69C7D1FC)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x69C7D1FC)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x69C7D1FC)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x69C7D1C8)
+I (D:\keil5\C51\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x69C7D1C8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x69C7D1C8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x69C7D1C8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x69C7D1FC)
+I (D:\keil5\C51\ARM\ARMCC\include\stddef.h)(0x588B8344)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69C7D1FC)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69C7D1FC)
+I (../Core/Inc/i2c.h)(0x69DCC94C)
+F (.\user\OLED.h)(0x69DF726C)()

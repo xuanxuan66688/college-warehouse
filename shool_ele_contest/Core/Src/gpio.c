@@ -57,9 +57,9 @@ void MX_GPIO_Init(void)
   HAL_GPIO_WritePin(GPIOB, Buzzer_Pin|BIN1_Pin|BIN2_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pins : TRA4_Pin TRA5_Pin TRA1_Pin TRA6_Pin
-                           TRA2_Pin TRA3_Pin */
+                           TRA2_Pin */
   GPIO_InitStruct.Pin = TRA4_Pin|TRA5_Pin|TRA1_Pin|TRA6_Pin
-                          |TRA2_Pin|TRA3_Pin;
+                          |TRA2_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
@@ -84,10 +84,16 @@ void MX_GPIO_Init(void)
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
+  /*Configure GPIO pin : TRA3_Pin */
+  GPIO_InitStruct.Pin = TRA3_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(TRA3_GPIO_Port, &GPIO_InitStruct);
+
   /*Configure GPIO pins : TapKey1_Pin TapKey2_Pin TapKey3_Pin */
   GPIO_InitStruct.Pin = TapKey1_Pin|TapKey2_Pin|TapKey3_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  GPIO_InitStruct.Pull = GPIO_PULLDOWN;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
 }

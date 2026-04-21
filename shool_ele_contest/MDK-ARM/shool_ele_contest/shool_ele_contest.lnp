@@ -7,8 +7,6 @@
 "shool_ele_contest\usart.o"
 "shool_ele_contest\stm32f1xx_it.o"
 "shool_ele_contest\stm32f1xx_hal_msp.o"
-"shool_ele_contest\oled.o"
-"shool_ele_contest\fonts.o"
 "shool_ele_contest\stm32f1xx_hal_gpio_ex.o"
 "shool_ele_contest\stm32f1xx_hal_i2c.o"
 "shool_ele_contest\stm32f1xx_hal.o"
@@ -31,6 +29,8 @@
 "shool_ele_contest\tracking.o"
 "shool_ele_contest\buzzer.o"
 "shool_ele_contest\tapkey.o"
+"shool_ele_contest\fonts.o"
+"shool_ele_contest\oled.o"
 --library_type=microlib --strict --scatter "shool_ele_contest\shool_ele_contest.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

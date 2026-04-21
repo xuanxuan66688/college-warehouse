@@ -28,6 +28,7 @@
 #include <stdio.h> //printf头文件
 #include <string.h>  //计算数组长度函数
 #include <String.h> //判断接收缓冲区头文件
+#include <stdlib.h>  //用于将字符串转为整数
 #include "motor.h"
 #include "encoder.h"
 #include "pid.h"
@@ -50,14 +51,21 @@
 
 /* Private macro -------------------------------------------------------------*/
 /* USER CODE BEGIN PM */
-#define LENGTH  1 //定义接收缓冲区一大小
+#define LENGTH  64 //定义接收缓冲区一大小
+#define base_speed -15
 /* USER CODE END PM */
 
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
 uint8_t RxBuff[LENGTH]={0};//接收缓冲区一
+uint8_t Buff[1]={0};
 uint8_t RxCount;
+
+//pid结构体定义
+pid_type_def pid_0;
+pid_type_def pid_1;
+pid_type_def K230_pid;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -71,18 +79,32 @@ void SystemClock_Config(void);
 //获取实际速度
 int16_t Actual_Speed_0;
 int16_t Actual_Speed_1;
-
-//定义目标速度
-int16_t target_speed_0=-10;
-int16_t target_speed_1=-10;
+float pwm_output_0;
+float pwm_output_1;//定义目标速度
+//float pwm_output_K230;
+int16_t target_speed_0=20;
+int16_t target_speed_1=20;
+int8_t speed_0=0,speed_1=0;
 //定义循迹标志位
 uint8_t Trflag=0;
 uint8_t State_T=0;//开启循迹标志位
+uint8_t State_K=0;//开启摄像头循迹标志位
 //定义串口标志位
 uint8_t Rxflag=0;
 //定义接收字符串
 uint8_t lastchar=0;
 uint8_t lastchar_3=0;
+//轻触开关标志位
+uint8_t wait_tap_flag=0;
+uint8_t tap_flag=0;
+//掉头标志位
+uint8_t wait_flag=0;
+//摄像头传回偏移量
+int16_t offset_flag=0;
+//路口判断标志位
+uint8_t cross_char=0;
+//pid速度是否输出标志位
+uint8_t speed_flag=1;
 /* USER CODE END 0 */
 
 /**
@@ -102,8 +124,17 @@ uint8_t Left=0;
 uint8_t Right=0;
 //定义转弯标志位（判断发挥题从左转入还是从右转入）
 uint8_t Judge_1=0; //1为左2为右
-//轻触开关标志位
-uint8_t tapkey=0;
+//视觉循迹标志位
+uint8_t	cross_flag=0;
+uint8_t Stop_flag=0;
+//pid参数定义
+float pid_param_0[3]={1.1,0.05,0.2};
+float pid_param_1[3]={1.2,0.01,0.0};
+float pid_param_K230[3]={0.05,0.0,0.08};
+// 初始化：位置式、最大输出100、最大积分100
+PID_init(&pid_0, PID_POSITION, pid_param_0, 100, 100);
+PID_init(&pid_1, PID_POSITION, pid_param_1, 100, 100);
+PID_init(&K230_pid, PID_POSITION, pid_param_K230, 15, 8);
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -130,6 +161,7 @@ uint8_t tapkey=0;
   MX_TIM3_Init();
   MX_TIM8_Init();
   MX_UART5_Init();
+  MX_UART4_Init();
   MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
   //开启定时器中断
@@ -140,49 +172,89 @@ uint8_t tapkey=0;
   //编码器初始化
    encoder_init();
   //串口接受函数一中断使能
-  HAL_UART_Receive_IT(&huart5,RxBuff,LENGTH);
+ HAL_UARTEx_ReceiveToIdle_IT(&huart5,RxBuff,LENGTH);
+ HAL_UARTEx_ReceiveToIdle_IT(&huart4,Buff,1);
  //硬件IIC初始化
   MX_I2C1_Init();
   //OLED初始化并清屏
-  OLED_Init();
-  
+ 
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
  while(1)
  {
-//	State_T=0; 
-//	 printf("%d,%d\r\n",Trflag,lastchar);//测试代码
+	 State_T=0;
+	 //printf("%d\r\n",speed_1);
+	 OLED_ShowNum(1,1,lastchar);
 	 if(HAL_GPIO_ReadPin(GPIOA,KEY_Pin)==1)//按键按下
 	 {
 		 break;
 	 }
-	 
  }
   while (1)
   {
 	  
 		State_T=1;//开启循迹
-	  OLED_ShowNum(1, 1, lastchar);//测试代码 
-	  OLED_ShowNum(1, 4, Trflag);//测试代码 
+//	  OLED_ShowNum(1, 1, lastchar);//测试代码 
+//	  OLED_ShowNum(1, 4, wait_tap_flag);//测试代码 
 	  
 	  /*
 	  逻辑处理区
 	  */
-			
+	  //
+//			if(wait_tap_flag == 1)  // 等待按键状态
+//			{
+//				Stop();
+//				if(tap() == 1)      // 检测到按键
+//				{
+//					Turn_Back();
+//				}
+//			}
+//	 		if(wait_flag==1)
+//			{
+//				Turn_Back();
+//			}
 			 //转弯传值函数
 			 if(Trflag==1&&lastchar==48)//lastchar=48置直行标志位(处理发挥第一问)
 			 {
-				 OLED_ShowNum(1, 1, lastchar);
 					State_T=1;
-					HAL_Delay(2000);
+					HAL_Delay(1900);
+					 wait_flag=1;
+					Turn_Back_2();	
+					Stop();
+					HAL_Delay(1000);
 					State_T=0;
-					Turn_Back();
-					State_T=1;
 					lastchar=100;//进入发挥第一问掉头标志位
-				 OLED_ShowNum(1, 1, lastchar);
+				 //OLED_ShowNum(1, 1, lastchar);
 			}
+			 if((Trflag==2&&lastchar==48)
+				 ||(Trflag==3&&lastchar==48))
+			 {
+				 Mode_3=0;
+				 State_T=1;
+					HAL_Delay(1900);
+					 wait_flag=1;
+					Turn_Back_2();	
+					Stop();
+					HAL_Delay(1000);
+					State_T=0;
+					lastchar=100;//进入发挥第一问掉头标志位
+				 Mode_3=49;
+			 }
+			 else if(lastchar==54)
+			 {
+				 Mode_3=0;//关闭T字路口识别标志位
+				 //清零T字转弯标志位
+				 Left=0;
+				 Right=0;
+				 State_T=1;//继续循迹
+			 }
+			 else if(lastchar==55)
+			 {
+				 Mode_3=49;//打开T字路口识别标志位
+			 }
 			//处理中病房走入远端病房
 			 else if(Trflag==1&&lastchar==57&&Judge_1==1)//左转进入中端病房
 			 {
@@ -207,32 +279,34 @@ uint8_t tapkey=0;
 				OLED_ShowNum(1, 1, lastchar);
 				State_T=0;
 				Turn_Left();
-				set_speed(-15,0);
-				set_speed(-15,0);
 				//HAL_Delay(500);
-				//printf("%d,%d\r\n",Trflag,lastchar);//测试代码
 				State_T=1;
-				HAL_Delay(2000);
+				HAL_Delay(1900);
 				State_T=0;
+				Stop();
+				HAL_Delay(200);
+				wait_flag=1;
 				Turn_Back();
-//				State_T=1;
+				Stop();
+				HAL_Delay(1000);
+				State_T=1;
 				Judge_1=1;  //表示先是左转转入
 				lastchar=81;//进入右转掉头回去的标志位
-				OLED_ShowNum(1, 1, lastchar);
 			}
 			else if(Trflag==1&&lastchar==50)
 			{
 				OLED_ShowNum(1, 1, lastchar);
 				State_T=0;
 				Turn_Right();
-				set_speed(-15,0);
-				set_speed(-15,0);
-				//HAL_Delay(500);
-				printf("%d,%d\r\n",Trflag,lastchar);//测试代码
 				State_T=1;
-				HAL_Delay(2000);
+				HAL_Delay(1900);
 				State_T=0;
+				Stop();
+				HAL_Delay(200);
+				wait_flag=1;
 				Turn_Back();
+				Stop();
+				HAL_Delay(1000);
 				State_T=1;
 				Judge_1=2;
 				lastchar=80;//进入左转掉头回去的标志位
@@ -266,8 +340,8 @@ uint8_t tapkey=0;
 				//Buzzer();
 				State_T=0;
 				Turn_Left();
-	//			printf("%d,%d\r\n",Trflag,lastchar);//测试代码
-	//			HAL_Delay(200);
+				set_speed(-15,0);
+				set_speed(-15,0);
 				State_T=1;
 				lastchar=0;
 				OLED_ShowNum(1, 1, lastchar);
@@ -277,8 +351,8 @@ uint8_t tapkey=0;
 				//Buzzer();
 				State_T=0;
 				Turn_Right();
-	//			printf("%d,%d\r\n",Trflag,lastchar);//测试代码
-	//			HAL_Delay(200);
+				set_speed(-15,0);
+				set_speed(-15,0);
 				State_T=1;
 				lastchar=0;
 				OLED_ShowNum(1, 1, lastchar);
@@ -293,10 +367,10 @@ uint8_t tapkey=0;
 	//			printf("%d,%d\r\n",Trflag,lastchar);//测试代码
 	//			HAL_Delay(200);
 				lastchar=81;
-				
 				Left+=1;
 				State_T=1;
 				HAL_Delay(500);
+				lastchar_3=80;
 				OLED_ShowNum(1, 1, lastchar);
 			}
 			else if((Trflag==3&&Mode_3==49&&lastchar==81)||(Trflag==3&&Mode_3==49&&lastchar_3==81))
@@ -377,19 +451,45 @@ void SystemClock_Config(void)
 
 /* USER CODE BEGIN 4 */
 /* USER CODE BEGIN 4 */
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
+
+void HAL_UARTEx_RxEventCallback(UART_HandleTypeDef *huart, uint16_t Size)
 {
-	if(huart->Instance==UART5)
+	 if(huart->Instance==UART5)
 	{
-		if(RxBuff[0] == 0x0D || RxBuff[0] == 0x0A)
+		for(int i=0; i<Size; i++)
+		{
+			if(RxBuff[i] == '\r' || RxBuff[i] == '\n')
+			{
+				RxBuff[i] = '\0';  // 把回车换行变成结束符
+			}
+		}
+	 if(atoi((char*)RxBuff) == 0)
+        {
+           cross_char=RxBuff[0];
+			//printf("【接收字母】= %c\r\n", cross_char);
+            memset(RxBuff, 0, Size);
+            HAL_UARTEx_ReceiveToIdle_IT(&huart5, RxBuff, LENGTH);
+            return;  // 直接退出
+        }
+		offset_flag = atoi((char *)RxBuff);
+		printf("【接收长度】= %d\r\n", Size); 
+		printf("接收到数据：%d\r\n", offset_flag);
+		// 清空缓冲区
+		memset(RxBuff, 0, Size);
+		HAL_UARTEx_ReceiveToIdle_IT(&huart5, RxBuff, LENGTH);
+	}
+	if(huart->Instance==UART4)
+	{
+		if(Buff[0] == 0x0D || Buff[0] == 0x0A)
 		
 		{
-			HAL_UART_Receive_IT(&huart5, RxBuff, LENGTH);
+			HAL_UARTEx_ReceiveToIdle_IT(&huart4, Buff, 1);
 			return;
 		}
-		lastchar = RxBuff[0];
+		lastchar = Buff[0];
+		//printf("%d\r\n",lastchar);
 		//重新开启接收函数一
-		HAL_UART_Receive_IT(&huart5, RxBuff, LENGTH);
+		HAL_UARTEx_ReceiveToIdle_IT(&huart4, Buff, 1);
 	}
 }
 /**
@@ -408,22 +508,50 @@ int fputc(int ch, FILE *f)
 */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 {
-	if(State_T==1)
+	
+	
+	static int count=0;
+	static int count_2=0;
+	static int K230_count=0;
+	if(htim->Instance == TIM4)
+	{
+		if(State_T==1)
 		{
 			Trflag=Tracking();
 		}
-
-	static int count=0;
-	if(htim->Instance == TIM4)
-	{
-		
+//		if(State_K==1)
+//		{
+//			 //K230Tracking(offset_flag);
+//		}
 		count++;
-		if(count==80)
+		count_2++;
+		K230_count++;//视觉循迹pid使用
+//		if(K230_count==10)
+//		{
+//			K230_count=0;
+//			float pwm_output_K230 = PID_calc(&K230_pid, offset_flag, 0);
+//			speed_0=base_speed-(int)pwm_output_K230;
+//			speed_1=base_speed+(int)pwm_output_K230;
+//			if(speed_flag==1)
+//			{
+//				set_speed(speed_0,0);
+//				set_speed(speed_1,1);
+//			}
+//		}
+		if(count==30)
 		{
 			count=0;
-			Actual_Speed_0=-get_speed_0();
-			Actual_Speed_1=get_speed_1();
+			Actual_Speed_0=get_speed_0();
+			Actual_Speed_1=-get_speed_1();
 			// HAL_GPIO_TogglePin(GPIOB,LED_Pin);
+		}
+		if(count_2==50)
+		{
+			 pwm_output_0 = PID_calc(&pid_0, Actual_Speed_0, target_speed_0);
+			 pwm_output_1 = PID_calc(&pid_1, Actual_Speed_1, target_speed_1);
+			// 把输出给电机
+//			set_speed((int)pwm_output_0,0); 
+//			set_speed((int)pwm_output_1,1); 
 		}
 	}
 }

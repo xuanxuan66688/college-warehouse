@@ -79,8 +79,8 @@ void Error_Handler(void);
 #define BIN1_GPIO_Port GPIOB
 #define BIN2_Pin GPIO_PIN_15
 #define BIN2_GPIO_Port GPIOB
-#define TRA3_Pin GPIO_PIN_10
-#define TRA3_GPIO_Port GPIOC
+#define TRA3_Pin GPIO_PIN_15
+#define TRA3_GPIO_Port GPIOA
 #define TapKey1_Pin GPIO_PIN_3
 #define TapKey1_GPIO_Port GPIOB
 #define TapKey2_Pin GPIO_PIN_4
