@@ -1,0 +1,1 @@
+hal_tftst7796\startup_stm32f103xe.o: startup_stm32f103xe.s
